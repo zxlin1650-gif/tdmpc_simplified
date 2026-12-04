@@ -1,0 +1,6 @@
+torch==2.7.0
+numpy==1.26.4
+gymnasium[classic-control]==1.0.0
+matplotlib
+imageio
+imageio-ffmpeg

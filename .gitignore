@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Backup archives
+*.tar.gz
+*.zip

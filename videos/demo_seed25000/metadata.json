@@ -1,0 +1,24 @@
+{
+  "environment": "Pendulum-v1",
+  "device": "cpu",
+  "checkpoint": "D:\\Documents\\tdmpc_simplified_backup\\tdmpc_simplified\\runs\\lr1e-4_seed0\\best.pt",
+  "training_seed": 0,
+  "checkpoint_step": 14000,
+  "planning_horizon": 5,
+  "candidate_sequences": 256,
+  "terminal_q_enabled": true,
+  "random_policy": {
+    "environment_seed": 25000,
+    "return": -1074.9760945244084,
+    "episode_length": 200,
+    "fps": 30,
+    "video": "random_policy.mp4"
+  },
+  "learned_policy": {
+    "environment_seed": 25000,
+    "return": -125.04700636958145,
+    "episode_length": 200,
+    "fps": 30,
+    "video": "learned_policy.mp4"
+  }
+}
