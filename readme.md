@@ -19,6 +19,19 @@ implementation, not a reproduction of TD-MPC2.
 
 ## System
 
+```mermaid
+flowchart TD
+    O["Real observation: 3 dimensions"] --> E["Encoder"]
+    E --> Z["Current latent: 16 dimensions"]
+    A["256 candidate action sequences"] --> R
+    Z --> R["Latent dynamics and reward rollout: H=5"]
+    R --> S["Discounted predicted rewards + terminal Q"]
+    S --> B["Select highest-scoring sequence"]
+    B --> U["Execute first action"]
+    U --> ENV["Real environment"]
+    ENV --> O
+```
+
 ```text
 Observation
     |
