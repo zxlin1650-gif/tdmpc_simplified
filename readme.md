@@ -19,6 +19,19 @@ implementation, not a reproduction of TD-MPC2.
 
 ## System
 
+```mermaid
+flowchart TD
+    O["Real observation: 3 dimensions"] --> E["Encoder"]
+    E --> Z["Current latent: 16 dimensions"]
+    A["256 candidate action sequences"] --> R
+    Z --> R["Latent dynamics and reward rollout: H=5"]
+    R --> S["Discounted predicted rewards + terminal Q"]
+    S --> B["Select highest-scoring sequence"]
+    B --> U["Execute first action"]
+    U --> ENV["Real environment"]
+    ENV --> O
+```
+
 ```text
 Observation
     |
@@ -303,6 +316,7 @@ between its best and last checkpoints.
 - TD-MPC2: https://arxiv.org/abs/2310.16828
 - Official TD-MPC2 repository: https://github.com/nicklashansen/tdmpc2
 - Gymnasium Pendulum: https://gymnasium.farama.org/environments/classic_control/pendulum/
+
 ## Training Flow and Experiment Report
 
 - [Training flow diagram and gradient boundaries](docs/training_flow.md)
