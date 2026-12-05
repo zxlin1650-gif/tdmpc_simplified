@@ -303,3 +303,15 @@ between its best and last checkpoints.
 - TD-MPC2: https://arxiv.org/abs/2310.16828
 - Official TD-MPC2 repository: https://github.com/nicklashansen/tdmpc2
 - Gymnasium Pendulum: https://gymnasium.farama.org/environments/classic_control/pendulum/
+## Training Flow and Experiment Report
+
+- [Training flow diagram and gradient boundaries](docs/training_flow.md)
+- [Detailed experiment report (Chinese)](docs/experiment_report.md)
+- [Exact evaluation environment snapshot](docs/evaluation_environment.json)
+- [Input data and source provenance](docs/report_provenance.json)
+
+![Training flow](docs/figures/training_flow.png)
+
+![Final CPU evaluation](docs/figures/final_evaluation.png)
+
+The report separates checkpoint-selection episodes, diagnostic episodes, and the final CPU test. Episode standard deviations and variability across training seeds are reported separately.
